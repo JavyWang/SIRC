@@ -52,7 +52,7 @@ For Facebook, replace the graph path with facebook.gml after placing an undirect
 
 ## Archived data and evaluation
 
-* data/synthetic.csv.gz contains 2,122,000 HBA/HER runs. Read with pandas.read_csv("data/synthetic.csv.gz", chunksize=100000). Historical SIRP strings are preserved. The CLI uses SIRC.
+* `data/HBA.csv.gz` (1,256,000 runs) and `data/HER.csv.gz` (866,000 runs) together contain 2,122,000 synthetic runs. Read either file with, for example, `pandas.read_csv("data/HBA.csv.gz", chunksize=100000)`. Both files include a header. Concatenate HBA followed by HER to recover the original row order. Historical SIRP strings are preserved. The CLI uses SIRC.
 * data/BA_real_test.csv contains 99,000 BA runs. data/related_BA_test contains three BA graphs.
 * data/real_network_detailed_results.csv contains 19,800 runs per empirical network. ML.py predicts cum_I_ratio from hpos, hrate and psi using 100 trees and shuffled five-fold row splits (seed 42). It averages fold MSE and R². Facebook yielded approximately 0.001568 and 0.9768. Repeated settings can occur in training and validation. This measures prediction for repeated runs, not generalization to unseen interventions.
 * The two sweeps overlap at psi=0.1 and hrate=0.2. Each hpos there has 200 rows per network with reused run IDs. All rows are retained.

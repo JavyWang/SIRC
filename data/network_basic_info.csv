@@ -1,0 +1,5 @@
+Network,Nodes,Edges,Max Degree,Min Degree,Mean Degree,Median Degree,Std Degree,Density
+anybeat,12645,49132,4800,1,7.77,2.0,54.44,0.000615
+facebook,4039,88234,1045,1,43.69,25.0,52.41,0.01082
+googleplus,211187,1143411,1790,1,10.83,2.0,36.69,5.1e-05
+s_opinion,75879,405740,3044,1,10.69,2.0,43.04,0.000141
