@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 # -----------------------------------------------------------------------------
 # File: simulator.py
-# Language: Python 3.10
+# Language: Python 3.12
 # Author:  Jingwei Wang & Gengjun Yao
 # Date:    2026-06-29
 # License: MIT

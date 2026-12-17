@@ -6,7 +6,9 @@ This repository contains SIRC simulations, mean-field functions and archived run
 
 ## Quick start
 
-Run from the directory containing this README. The tested environment used Python 3.12.16 on Linux. No GPU or raw social graph is needed.
+Use **Python 3.12** with the packages pinned in `requirements.txt`. This release was tested on Linux with Python 3.12.16. The original experiments used Python 3.10 with earlier package versions.
+
+Run the commands below from the directory containing this README. No GPU or raw social graph is needed.
 
 ```bash
 conda create -n sirc python=3.12 pip -y

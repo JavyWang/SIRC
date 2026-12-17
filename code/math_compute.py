@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 # -----------------------------------------------------------------------------
 # File: math_compute.py
-# Language: Python 3.10
+# Language: Python 3.12
 # Author:  Jingwei Wang & Gengjun Yao
 # Date:    2026-06-30
 # License: MIT

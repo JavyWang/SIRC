@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 # -----------------------------------------------------------------------------
 # File: networks.py
-# Language: Python 3.10
+# Language: Python 3.12
 # Author:  Jingwei Wang & Gengjun Yao
 # Date:    2025-08-30
 # License: MIT
